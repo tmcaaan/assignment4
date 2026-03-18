@@ -137,7 +137,7 @@ li:last-child {
 
   #newslist span {
   display: inline-block;
-  width: auto;        /* ←これ大事 */
+  width: auto;
 }
 
   #newslist li + li {
