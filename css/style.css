@@ -1,0 +1,187 @@
+/* ヘッダー */
+header {
+  position: absolute;
+  width: 100%;
+  background-color: rgba(0,0,0,0);
+  justify-content: space-between;
+  z-index: 10;
+}
+
+.container {
+  max-width: 1200px;  
+  margin: 0 auto;   
+  padding: 0 20px;   
+}
+
+.header-top {
+  display: flex;
+  justify-content: space-between;
+  align-items: flex-start;
+}
+
+.header-top a {
+  display: inline-block;
+}
+
+header .logo {
+  height: 100px;
+  padding-top: 20px;
+}
+
+.logo {
+  display: block;
+}
+
+nav {
+  margin-top: -30px;
+}
+
+nav ul {
+  display: flex;
+  justify-content: flex-end;
+  list-style: none;
+  gap: 15px;
+  margin: 0;
+  padding: 0;
+}
+
+nav ul li a {
+  color: white;
+  font-size: 13px;
+  text-decoration: none;
+  font-weight: bold;
+}
+
+
+/* 採用リンク */
+.recruit {
+  display: block;
+  margin-top: 20px;
+  margin-left: auto;
+  background-color: rgba(0,0,0,0);
+  color: white;
+  font-size: 13px;
+  padding: 5px 0;
+  text-decoration: none;
+  font-weight: bold;
+  border: 1px solid white;
+  padding: 5px 12px;
+}
+
+.recruit::after {
+  content: "＞";
+  color: orange;
+  margin-left: 5px;
+}
+
+/* メインビジュアル */
+.mainvisual {
+  top: 0;
+  display: block;
+  width: 100%; 
+}
+
+.pc {
+  display: block;
+}
+
+.sp {
+  display: none;
+}
+
+/* おすすめメニュー */
+h2 {
+  text-align: center;
+  margin-top: 50px;
+  font-size: 30px;
+}
+
+p {
+  text-align: center;
+  margin-bottom: 30px;
+  font-size: 25px;
+  color: #555;
+}
+
+#recoimg {
+  display: flex;
+  gap: 10px;
+  justify-content: center;
+  
+  overflow-x: auto;      /* ← 横スクロール */
+  scroll-snap-type: x mandatory; /* ← スライドっぽく止まる */
+  padding: 10px;
+}
+
+#recoimg img {
+  width: 100%;          /* ← 1枚が画面いっぱい🔥 */
+  flex-shrink: 0;       /* ← 縮まない */
+  scroll-snap-align: start;
+}
+
+/* スマホ対応 */
+@media screen and (max-width: 600px) {
+  nav ul {
+    flex-direction: column;
+    gap: 10px;
+  }
+  .slider img {
+    width: 150px;
+  }
+  .recruit {
+  margin-top: 20px;
+}
+}
+
+/* ハンバーガーボタン */
+.menu-btn {
+  position: absolute;
+  top: 20px;
+  right: 20px;
+  display: none;
+  font-size: 24px;
+  background: none;
+  border: none;
+  color: white;
+}
+
+/* スマホだけ表示 */
+@media screen and (max-width: 600px) {
+  .menu-btn {
+    display: block;
+  }
+
+  nav {
+    display: none;
+  }
+
+  nav.active {
+    display: block;
+  }
+
+  nav ul {
+    flex-direction: column;
+  }
+
+   .recruit {
+    border: none;
+    gap: 5px;
+  }
+
+  /* ＞消す */
+  .recruit::after {
+    content: "";
+  }
+
+.pc {
+  display: none;
+}
+
+.sp {
+  display: block;
+}
+
+
+}
+
+
