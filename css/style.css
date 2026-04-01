@@ -122,6 +122,10 @@ p {
 
 /* スマホ対応 */
 @media screen and (max-width: 600px) {
+  .container .header-top {
+    max-width: 90%;
+  }
+
   nav ul {
     flex-direction: column;
     gap: 10px;
